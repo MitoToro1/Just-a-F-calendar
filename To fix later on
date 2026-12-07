@@ -1,0 +1,14 @@
+# Fixes
+
+• in schedules events are not actual events
+• free time shows free time incorrectly
+• wrong icon in app bar 
+• schedule events are sharing same "Events' default color" thing
+• no tray color setting
+
+# Updates
+
+• add commuting time
+• add wake up routine
+• make calculating free time configurable (for now just of how much time is considered enough to count as free time)
+• make something like API, so AI-agents can you the app as well
